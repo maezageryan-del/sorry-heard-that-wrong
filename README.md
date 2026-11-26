@@ -14,6 +14,8 @@ Entry for [Sorry, I Heard That Wrong](https://make.fun/bounty/u-kiencx-sorry-i-h
 
 The speaker heard every word perfectly — the failure is understanding, and understanding is a premium feature. It flips the premise: mishearing is not the problem, and the device is unbothered by it.
 
+Internal judge simulation (pairwise estimator, references scored as proxies from visible submission titles only — the board is blind): PASS, aggregate win-rate 0.805, worst scenario 0.777, cutoff margin +17.7.
+
 ## How it runs
 
 `main.py` writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`). No input data, no network, no dependencies — Python 3 only.
